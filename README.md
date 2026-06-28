@@ -4,6 +4,31 @@
 📖 About The Project
 A comprehensive desktop application engineered to seamlessly manage student registrations for the Skills International School. Developed to showcase practical application of database architecture and object-oriented programming as part of the Higher National Diploma in Software Engineering at ESOFT Metro Campus, this system completely streamlines administrative workflows. It upgrades manual, paper-based record-keeping into a secure, centralized, and highly efficient digital solution.
 
+<img width="658" height="693" alt="image" src="https://github.com/user-attachments/assets/844b949a-f433-4c25-84fb-95e6bdeededa" />
+
+<img width="672" height="1038" alt="image" src="https://github.com/user-attachments/assets/dbf2b78a-cbeb-4004-a5a9-cf7a5baa248a" />
+
+<img width="633" height="450" alt="image" src="https://github.com/user-attachments/assets/6427e441-619b-4ea6-ba83-13d94b861f3e" />
+
+<img width="745" height="360" alt="image" src="https://github.com/user-attachments/assets/d9f1b626-838a-4ac7-aa4c-f7a7f9c9d53f" />
+
+<img width="516" height="268" alt="image" src="https://github.com/user-attachments/assets/c4527c7b-299f-4e83-ba44-b9215cef70ed" />
+
+<img width="729" height="1050" alt="image" src="https://github.com/user-attachments/assets/2ee407a7-d3d8-40eb-9134-89a897467da6" />
+
+<img width="656" height="377" alt="image" src="https://github.com/user-attachments/assets/5ee64f9f-55f7-467b-97c1-f496859f66b4" />
+
+<img width="671" height="302" alt="image" src="https://github.com/user-attachments/assets/36bf17c1-9627-4a87-9a3f-51b17d4d9a62" />
+
+<img width="440" height="273" alt="image" src="https://github.com/user-attachments/assets/c307bc64-8df9-4529-a18e-c1991906ab87" />
+
+<img width="593" height="413" alt="image" src="https://github.com/user-attachments/assets/777a2075-aff5-4751-aed4-3234beef9ab8" />
+
+
+
+
+
+
 ✨ Key Features
 🔐 Secure User Authentication: A robust admin login system fortified with intelligent error handling for invalid credentials and missing inputs. It also features a sleek password visibility toggle for enhanced user experience.
 
@@ -24,3 +49,4 @@ A comprehensive desktop application engineered to seamlessly manage student regi
 
 👩‍💻 Author
 Mohamed Aazil
+
